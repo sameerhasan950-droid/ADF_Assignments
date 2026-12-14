@@ -1,0 +1,67 @@
+cutomer_id,name,email,city
+101,charan,Charan@gmail.com,bANGalore
+102,NULL,NULL,Chennai
+103,rohan,rohan@gmail.com,bangalore
+101,charan,Charan@gmail.com,bANGalore
+103,ROHAN,Rohan@gmail.com,bangalore
+======================
+assignemnt1:-
+
+1. remove duplicates --> 3 
+2. convert email_id, city to the lower case --> 2
+3. remove the records with NULL names or email_id's --> 1
+4. filter the customers from bangalore --> 4
+5. write the output to the data lake  --> 5
+
+
+assignemnt2:-
+
+1. read citibike data
+2. convert the started_at(timestamp column) into date 'yyyy-MM-dd' 
+3. count each day how many rides are happend.
+4. findout which day has max rides and which day has min rides, findout total rides of all the days
+=======================================
+
+from ADF will trigegr ADB notebook
+in ADF will run data flows
+
+
+optimize:-
+1. partitions --> transaction_data/date=2025-01-01
+					transaction_data/date=2025-01-02
+					transaction_data/date=2025-01-03
+					transaction_data/date=2025-01-04
+
+2. no of transformations/ remove unndecessary transformations/ doing transformations at right time
+3. join complexity
+4. optimize compute size --> data volume, no of transformations, execution frequency
+
+===============================
+tables --> data base -> data warehouse 
+data lake
+data lake house
+
+===============================
+
+control flow activities:-
+
+
+
+
+storage_account/project1/orders_raw_data/date=2026-12-13
+storage_account/project1/manufactured_raw_data/date= NO data
+storage_account/project1/logistics_raw_data/date= NO data
+
+3 pipelines
+1. orders
+2. manufactured
+3. logistics
+
+4th pipeline -> depends on the output data of above 3 pipelines
+
+5 o clock
+
+
+
+def sum(n1, n2):
+	return n1+n2
